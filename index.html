@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkmate Realms • Club Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- background -->
+
+    <div class="background-glow"></div>
+
+    <!-- container -->
+
+    <div class="container">
+
+        <!-- header -->
+
+        <header>
+
+            <h1>♔ Checkmate Realms ♔</h1>
+
+            <p>Live Chess.com Club Statistics</p>
+
+        </header>
+
+        <!-- overview -->
+
+        <section class="card">
+
+            <h2>Club Overview</h2>
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <div class="stat-number" id="memberCount">
+
+                        ...
+
+                    </div>
+
+                    <div class="stat-label">
+
+                        Members
+
+                    </div>
+
+                </div>
+
+                <div class="stat">
+
+                    <div class="stat-number" id="dailyMatches">
+
+                        ...
+
+                    </div>
+
+                    <div class="stat-label">
+
+                        Daily Matches
+
+                    </div>
+
+                </div>
+
+                <div class="stat">
+
+                    <div class="stat-number" id="liveMatches">
+
+                        ...
+
+                    </div>
+
+                    <div class="stat-label">
+
+                        Live Matches
+
+                    </div>
+
+                </div>
+
+                <div class="stat">
+
+                    <div class="stat-number" id="completedMatches">
+
+                        ...
+
+                    </div>
+
+                    <div class="stat-label">
+
+                        Completed
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- loading -->
+
+        <section id="loading" class="card loading">
+
+            <div class="spinner"></div>
+
+            <h2>Loading Club Data...</h2>
+
+            <p>Retrieving live information from Chess.com.</p>
+
+        </section>
+
+        <!-- error -->
+
+        <section id="error" class="card error" style="display:none;">
+
+            <h2>Unable to Load Data</h2>
+
+            <p>
+
+                The Chess.com API could not be reached.
+
+                Please try again in a few moments.
+
+            </p>
+
+        </section>
+
+        <!-- club -->
+
+        <section class="card">
+
+            <h2>Club Information</h2>
+
+            <table>
+
+                <tbody>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <td id="clubName">Loading...</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Country</th>
+
+                        <td id="clubCountry">Loading...</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Visibility</th>
+
+                        <td id="clubVisibility">Loading...</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Created</th>
+
+                        <td id="clubCreated">Loading...</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Admin</th>
+
+                        <td id="clubAdmin">Loading...</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- matches -->
+
+        <section class="card">
+
+            <h2>Club Matches</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Opponent</th>
+
+                            <th>Type</th>
+
+                            <th>Status</th>
+
+                            <th>Result</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="matchesTable">
+
+                        <tr>
+
+                            <td colspan="4">
+
+                                Loading matches...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- members -->
+
+        <section class="card">
+
+            <h2>Members</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Username</th>
+
+                            <th>Joined</th>
+
+                            <th>Country</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="membersTable">
+
+                        <tr>
+
+                            <td colspan="3">
+
+                                Loading members...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- refresh -->
+
+        <section class="card" style="text-align:center;">
+
+            <button id="refreshButton">
+
+                Refresh Data
+
+            </button>
+
+        </section>
+
+        <!-- footer -->
+
+        <footer>
+
+            ♔ Checkmate Realms • Live Club Dashboard • Powered by Chess.com API ♔
+
+        </footer>
+
+    </div>
+
+    <!-- script -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
